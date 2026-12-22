@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>the expansion pack</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600&family=Playfair+Display:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="fx"></div>
+<!-- MUSIC FILE GOES HERE: assets/background-music.mp3 -->
+<audio id="bgm" src="assets/background-music.mp3" loop></audio>
+<button id="musicBtn" onclick="toggleMusic()"><span class="eq"><i></i><i></i><i></i></span><span id="musicLbl">music</span></button>
+<div id="toasts"></div>
+
+<section id="intro" class="screen active">
+  <div class="tags mono"><span id="egg1">ep // 2027</span><span>classified access</span><span>player 01: shub</span><span>player 02: yatu</span></div>
+  <h1>the expansion pack</h1>
+  <p class="mono rose">a special edition experience</p>
+  <p class="quote">"new year. new missions. same favourite player."</p>
+  <p class="dim" id="welcome"></p>
+  <div class="preview"><span class="mono">mission progress</span><div class="bar"><i id="pv"></i></div></div>
+  <button class="btn" onclick="enter()">enter</button>
+</section>
+
+<div id="shell" class="screen"><nav id="nav"></nav><main id="view"></main></div>
+<script src="script.js"></script>
+</body>
+</html>
